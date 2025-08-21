@@ -1,0 +1,19 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-ggdb",
+      "-O0",
+      "-c",
+      "-o",
+      "build/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/tom/Programming/C/hamming_codes",
+    "file": "/home/tom/Programming/C/hamming_codes/src/main.c",
+    "output": "/home/tom/Programming/C/hamming_codes/build/main.o"
+  }
+]
